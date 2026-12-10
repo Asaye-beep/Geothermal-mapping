@@ -39,13 +39,7 @@ The quick test checks script syntax, dependencies and a small synthetic Random F
 
 ## Data
 
-Research data are not included. Set `EARS_BASE` to a folder containing:
-
-- `ML_Data/` : predictor GeoTIFFs, `EARS_geothermal_sites.csv`, masks
-- `Data_sources/` : `EARS_holocene_volcanoes.csv`, `EARS_quakes_shallow.csv`
-- `Final_Lineament_Products/` : intermediate products and outputs
-
-Data sources: [list each dataset with its link or DOI and terms of use]
+All primary datasets analyzed in this study are openly available from versioned public repositories: merged topography–bathymetry from Copernicus DEM GLO-90 (https://doi.org/10.5270/ESA-c5d3d65) and GEBCO 2023 (https://doi.org/10.5285/f98b053b-0cbc-6c23-e053-6c86abc0af7b); gravity from the World Gravity Map 2012 (https://wgm2012.bgi.obs-mip.fr); magnetic anomaly from the World Digital Magnetic Anomaly Map v2.2 (https://wdmam.org); crustal structure (Moho) from CRUST1.0 (https://igppweb.ucsd.edu/~gabi/crust1.html); seismicity from the USGS earthquake catalogue (https://earthquake.usgs.gov); Holocene volcanoes from the Smithsonian Global Volcanism Program, Volcanoes of the World (https://volcano.si.edu); and surface heat flow from the IHFC Global Heat Flow Database, Release 2021 (https://doi.org/10.5880/fidgeo.2021.014).
 
 ## Running
 
