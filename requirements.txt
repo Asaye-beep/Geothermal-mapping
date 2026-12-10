@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+rasterio
+scipy
+scikit-learn
+shap
+Pillow
+ipython

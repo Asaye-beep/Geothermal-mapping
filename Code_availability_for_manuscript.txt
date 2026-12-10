@@ -1,0 +1,10 @@
+Code availability section
+
+Name of the code: EARS geothermal prospectivity mapping (Geothermal-mapping)
+Contact: [asaye.g@wldu.edu.et]
+Program language: Python (developed with 3.9.12)
+Software required: NumPy, pandas, Matplotlib, rasterio, SciPy, scikit-learn, SHAP, Pillow, IPython
+Program size: about 256 KB
+License: MIT
+The source codes are available for downloading at the link:
+https://github.com/Asaye-beep/Geothermal-mapping
