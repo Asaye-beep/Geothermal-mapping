@@ -1,7 +1,7 @@
 # Leakage-Controlled, Uncertainty-Aware and Explainable Machine Learning for Geothermal Prospectivity Mapping in the East African Rift System
 
-**Authors:** [Author names and affiliations]
-**Contact:** [corresponding author e-mail]
+**Authors:Asaye Getenet Zelalem** [China university of Geoscience and Woldia university]
+**Contact:** [asaye.g@wldu.edu.et or asayegetenet526723@gmail.com]
 
 ## Overview
 
